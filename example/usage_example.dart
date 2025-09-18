@@ -28,8 +28,8 @@ class PovelikaUsageExample {
     );
 
     if (filePaths != null && filePaths.isNotEmpty) {
-      // 2. Анализ R-JPEG файлов
-      final thermalDataList = await _fileService.importRjpegFiles(filePaths);
+      // 2. Анализ T-JPEG файлов
+      final thermalDataList = await _fileService.importTjpegFiles(filePaths);
 
       // 3. Сохранение в базу данных
       for (final thermalData in thermalDataList) {
@@ -61,7 +61,7 @@ class PovelikaUsageExample {
     if (allData.isNotEmpty) {
       final sampleData = allData.first;
       if (sampleData.rjpegPath != null) {
-        final analysisResult = await _thermalAnalysisService.analyzeRjpegFile(
+        final analysisResult = await _thermalAnalysisService.analyzeTjpegFile(
           sampleData.rjpegPath!,
         );
 
