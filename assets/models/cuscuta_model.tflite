@@ -1,0 +1,6 @@
+# Placeholder for TFLite model
+# This is a dummy file - replace with actual model from TensorFlow Hub or Hugging Face
+# Expected model: MobileNetV2-based classifier for cuscuta detection
+# Input: 20x20x3 RGB image
+# Output: Probability of cuscuta presence (0.0 to 1.0)
+
